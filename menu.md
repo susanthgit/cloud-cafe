@@ -9,3 +9,8 @@
 Cold Drinks
 - Iced Latte - .00
 - Cold Brew - .50
+
+## 
+Snacks
+- Cake - 5.00
+- Chocalate - 1.50
